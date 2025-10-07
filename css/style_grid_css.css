@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: hsl(0, 0%, 54%);
+}
+
+.boxes{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+section{
+    position: fixed;
+    top: 0;
+    display: grid;
+    height: max(40vh,25rem);
+    width: max(40vh,25rem);
+    gap: 1rem;
+    grid-template-columns: repeat(6,1fr);
+    grid-template-rows: repeat(6,1fr);
+    padding: 1rem;
+    justify-items: center; /*az egyes grid gyerekek elemek*/
+    justify-content: center; /*A grid gyermek elemek összesége*/
+    align-content: center; /*A grid gyermek elemek összesége*/
+    align-items: center;/*az egyes grid gyerekek elemek*/
+}
+
+
+article:nth-child(3){
+    scale: .9;
+    cursor: pointer;
+    user-select: none;  /*    nagyon nagyon nagyon hasznos lesz az uj properti, NEM LEHET KIJELÖKLNI  */
+}
+
+article:nth-child(3):active{
+    scale: 1.05;
+}
+
+article{
+    border: 3px solid black;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(rgb(50, 100, 62) ,rgb(46, 46, 34),rgb(17, 41, 17));
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: scale .3s;
+}
+
+article:hover{
+    box-shadow: 0px 0px 10px 3px black;
+}
+
+
+    
+
+

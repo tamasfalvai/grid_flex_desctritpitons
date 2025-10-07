@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    height: 100vh;
+    align-content: center;  /*Csak több sorba tördeltben működik*/
+    align-items: center;
+    justify-content: center;
+}
+
+
+article:nth-child(3){
+    scale: .9;
+    cursor: pointer;
+    user-select: none;  /*    nagyon nagyon nagyon hasznos lesz az uj properti, NEM LEHET KIJELÖKLNI  */
+}
+
+article:nth-child(3):active{
+    scale: 1.05;
+}
+
+article{
+    border: 3px solid black;
+    width: 6vw;
+    height: 6vw;
+    background: radial-gradient(rgb(50, 100, 62) ,rgb(46, 46, 34),rgb(17, 41, 17));
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: scale .3s;
+}
+
+article:hover{
+    box-shadow: 0px 0px 10px 3px black;
+}
